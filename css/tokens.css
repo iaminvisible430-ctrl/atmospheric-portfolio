@@ -1,0 +1,48 @@
+/* Design Tokens — 60-30-10 Color Architecture & Typography Scale */
+:root {
+  --bg-canvas: #08090d;
+  --bg-elevated: #0f1118;
+  --surface-card: rgba(255, 255, 255, 0.035);
+  --surface-card-hover: rgba(255, 255, 255, 0.06);
+  --surface-glass: rgba(14, 16, 24, 0.72);
+  --border-hairline: rgba(255, 255, 255, 0.08);
+  --border-highlight: rgba(255, 255, 255, 0.16);
+  --text-primary: #f4f6fb;
+  --text-secondary: #a1a8b8;
+  --text-muted: #6f7687;
+  --accent-primary: #10b981;
+  --accent-secondary: #34d399;
+  --accent-glow: rgba(16, 185, 129, 0.22);
+  --accent-ambient: rgba(99, 102, 241, 0.16);
+  --accent-ink: #041c13;
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+  --container-max: 1140px;
+  --nav-height: 68px;
+  --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="light"] {
+  --bg-canvas: #faf9f6;
+  --bg-elevated: #f1efe9;
+  --surface-card: rgba(18, 20, 23, 0.03);
+  --surface-card-hover: rgba(18, 20, 23, 0.06);
+  --surface-glass: rgba(250, 249, 246, 0.78);
+  --border-hairline: rgba(18, 20, 23, 0.09);
+  --border-highlight: rgba(18, 20, 23, 0.18);
+  --text-primary: #121417;
+  --text-secondary: #4a5160;
+  --text-muted: #6b7280;
+  --accent-primary: #059669;
+  --accent-secondary: #10b981;
+  --accent-glow: rgba(5, 150, 105, 0.14);
+  --accent-ambient: rgba(99, 102, 241, 0.1);
+  --accent-ink: #ffffff;
+}
